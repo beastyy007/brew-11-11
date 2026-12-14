@@ -1,7 +1,7 @@
 {
   "name": "restaurant-order-app",
   "version": "1.0.0",
-  "description": "QR‑code based ordering system for Mama Mia Artisan Kitchen",
+  "description": "QR‑code based ordering system for brew 11:11 Artisan Kitchen",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"

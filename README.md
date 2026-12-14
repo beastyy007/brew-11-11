@@ -1,4 +1,4 @@
-# Mama Mia Artisan Kitchen - Online Ordering
+# brew 11:11 Artisan Kitchen - Online Ordering
 
 This is a full‑stack prototype for QR‑code based ordering.
 

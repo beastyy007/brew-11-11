@@ -1,0 +1,6 @@
+node_modules/
+server-test.log
+server-test-error.log
+.env
+.env.*
+!.env.example

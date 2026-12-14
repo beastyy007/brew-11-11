@@ -1,79 +1,47 @@
 [
   {
-    "id": "ORD-780675",
-    "table": "1",
-    "customerName": "jenil",
-    "customerPhone": "6353457139",
-    "notes": "",
-    "items": [
-      {
-        "name": "Creamy Mushroom Alfredo",
-        "price": 229,
-        "qty": 1
-      },
-      {
-        "name": "Aglio Olio",
-        "price": 229,
-        "qty": 1
-      }
-    ],
-    "total": 458,
-    "status": "Ready",
-    "timestamp": "2026-12-06T06:49:40.675Z"
-  },
-  {
-    "id": "ORD-291411",
-    "table": "1",
+    "id": "ORD-094649",
+    "table": "3",
     "customerName": "harshil",
     "customerPhone": "6353457139",
     "notes": "",
     "items": [
       {
-        "name": "Forest Mushroom",
-        "price": 259,
+        "name": "Coconut Cloud",
+        "price": 310,
         "qty": 1
       },
       {
-        "name": "Pesto Gnocchi",
-        "price": 259,
-        "qty": 1
-      },
-      {
-        "name": "Pomodoro Gnocchi",
-        "price": 259,
+        "name": "Banana Moon",
+        "price": 350,
         "qty": 1
       }
     ],
-    "total": 777,
-    "status": "Pending",
-    "timestamp": "26/11/2026, 5:11:31 pm"
+    "total": 660,
+    "status": "Completed",
+    "timestamp": "2026-12-14T10:11:34.649Z"
   },
   {
-    "id": "ORD-108084",
-    "table": "1",
+    "id": "ORD-085697",
+    "table": "3",
     "customerName": "harshil",
     "customerPhone": "6353457139",
     "notes": "",
     "items": [
       {
-        "name": "Creamy Mushroom Alfredo",
-        "price": 229,
+        "name": "Coconut Cloud",
+        "price": 310,
         "qty": 1
       },
       {
-        "name": "Aglio Olio",
-        "price": 229,
-        "qty": 1
-      },
-      {
-        "name": "Pesto Spaghetti",
-        "price": 229,
+        "name": "Banana Moon",
+        "price": 350,
         "qty": 1
       }
     ],
-    "total": 687,
-    "status": "Pending",
-    "timestamp": "26/11/2026, 5:08:28 pm"
+    "total": 660,
+    "status": "Completed",
+    "timestamp": "2026-12-14T10:11:25.697Z"
   },
   {
     "id": "ORD-811364",
@@ -101,33 +69,6 @@
     "total": 658,
     "status": "Completed",
     "timestamp": "13/11/2026, 2:53:31 pm"
-  },
-  {
-    "id": "ORD-892812",
-    "table": "2",
-    "customerName": "harshil",
-    "customerPhone": "6353457139",
-    "notes": "",
-    "items": [
-      {
-        "name": "Creamy Mushroom Alfredo",
-        "price": 229,
-        "qty": 1
-      },
-      {
-        "name": "Aglio Olio",
-        "price": 229,
-        "qty": 1
-      },
-      {
-        "name": "Pesto Spaghetti",
-        "price": 229,
-        "qty": 1
-      }
-    ],
-    "total": 687,
-    "status": "Preparing (Partial)",
-    "timestamp": "20/11/2026, 3:31:32 pm"
   },
   {
     "id": "ORD-101323",

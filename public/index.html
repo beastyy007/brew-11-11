@@ -1642,20 +1642,28 @@
                 };
 
                 if (type === 'whatsapp') {
-                    const isPickup = String(t).toLowerCase().includes('pickup') || String(t).toLowerCase().includes('self');
-                    let msg = `*🍵 New Order - brew 11:11 *%0A`;
-                    msg += isPickup ? `🛍️ *Order Type:* Pickup / Self-Service%0A` : `📍 *Table:* #${t}%0A`;
-                    msg += `👤 *Customer:* ${encodeURIComponent(name)} (${encodeURIComponent(phone)})%0A`;
-                    if (notes) msg += `📝 *Notes:* ${encodeURIComponent(notes)}%0A`;
-                    msg += `-------------------%0A`;
-                    c.forEach(i => {
-                        msg += `• ${encodeURIComponent(i.name)} x${i.qty} = ₹${i.price * i.qty}%0A`;
-                    });
-                    msg += `-------------------%0A`;
-                    msg += `*Grand Total:* ₹${total}%0A`;
-                    msg += `_Sent via QR Ordering_`;
-                    window.open(`https://wa.me/917405669990?text=${msg}`, '_blank', 'noopener,noreferrer');
-                    return;
+    const isPickup = String(t).toLowerCase().includes('pickup') || String(t).toLowerCase().includes('self');
+    
+    // Normal string banavo (\n sathe)
+    let msg = `*🍵 New Order - brew 11:11*\n`;
+    msg += isPickup ? `🛍️ *Order Type:* Pickup / Self-Service\n` : `📍 *Table:* #${t}\n`;
+    msg += `👤 *Customer:* ${name} (${phone})\n`;
+    if (notes) msg += `📝 *Notes:* ${notes}\n`;
+    msg += `-------------------\n`;
+    
+    c.forEach(i => {
+        msg += `• ${i.name} x${i.qty} = ₹${i.price * i.qty}\n`;
+    });
+    
+    msg += `-------------------\n`;
+    msg += `*Grand Total:* ₹${total}\n`;
+    msg += `_Sent via QR Ordering_`;
+
+    // Last ma aakha message ne ek j vaar encode karo
+    const encodedMsg = encodeURIComponent(msg);
+    window.open(`https://wa.me/917405669990?text=${encodedMsg}`, '_blank', 'noopener,noreferrer');
+    return;
+}
                 }
 
                 ordersStore.unshift(orderData);
